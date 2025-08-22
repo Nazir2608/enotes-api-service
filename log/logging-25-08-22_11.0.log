@@ -1,0 +1,64 @@
+2025-22-01 11 INFO  [http-nio-8080-exec-10] com.becoder.aspect.LoggingAspect - Calling :: AuthController :: registerUser()
+2025-22-01 11 INFO  [http-nio-8080-exec-10] c.becoder.controller.AuthController - AuthController : registerUser() : Exceution Start
+2025-22-01 11 INFO  [http-nio-8080-exec-10] com.becoder.aspect.LoggingAspect - Calling :: AuthServiceImpl :: register()
+2025-22-01 11 INFO  [http-nio-8080-exec-10] c.b.service.impl.AuthServiceImpl - AuthServiceImpl : register() : Exceution Start
+2025-22-01 11 ERROR [http-nio-8080-exec-10] c.b.exception.GlobalExceptionHandler - GlobalExceptionHandler : handleIllegalArgumentException : mobno is invalid
+2025-22-01 11 WARN  [http-nio-8080-exec-10] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [java.lang.IllegalArgumentException: mobno is invalid]
+2025-22-02 11 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Calling :: AuthController :: registerUser()
+2025-22-02 11 INFO  [http-nio-8080-exec-3] c.becoder.controller.AuthController - AuthController : registerUser() : Exceution Start
+2025-22-02 11 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Calling :: AuthServiceImpl :: register()
+2025-22-02 11 INFO  [http-nio-8080-exec-3] c.b.service.impl.AuthServiceImpl - AuthServiceImpl : register() : Exceution Start
+2025-22-02 11 ERROR [http-nio-8080-exec-3] c.b.exception.GlobalExceptionHandler - GlobalExceptionHandler : handleIllegalArgumentException : role is invalid[1, 2]
+2025-22-02 11 WARN  [http-nio-8080-exec-3] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [java.lang.IllegalArgumentException: role is invalid[1, 2]]
+2025-22-03 11 INFO  [http-nio-8080-exec-1] com.becoder.aspect.LoggingAspect - Calling :: AuthController :: registerUser()
+2025-22-03 11 INFO  [http-nio-8080-exec-1] c.becoder.controller.AuthController - AuthController : registerUser() : Exceution Start
+2025-22-03 11 INFO  [http-nio-8080-exec-1] com.becoder.aspect.LoggingAspect - Calling :: AuthServiceImpl :: register()
+2025-22-03 11 INFO  [http-nio-8080-exec-1] c.b.service.impl.AuthServiceImpl - AuthServiceImpl : register() : Exceution Start
+2025-22-03 11 ERROR [http-nio-8080-exec-1] c.b.exception.GlobalExceptionHandler - GlobalExceptionHandler : handleIllegalArgumentException : role is invalid[1]
+2025-22-03 11 WARN  [http-nio-8080-exec-1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [java.lang.IllegalArgumentException: role is invalid[1]]
+2025-22-04 11 INFO  [http-nio-8080-exec-4] com.becoder.aspect.LoggingAspect - Calling :: AuthController :: registerUser()
+2025-22-04 11 INFO  [http-nio-8080-exec-4] c.becoder.controller.AuthController - AuthController : registerUser() : Exceution Start
+2025-22-04 11 INFO  [http-nio-8080-exec-4] com.becoder.aspect.LoggingAspect - Calling :: AuthServiceImpl :: register()
+2025-22-04 11 INFO  [http-nio-8080-exec-4] c.b.service.impl.AuthServiceImpl - AuthServiceImpl : register() : Exceution Start
+2025-22-04 11 ERROR [http-nio-8080-exec-4] c.b.exception.GlobalExceptionHandler - GlobalExceptionHandler : handleIllegalArgumentException : role is invalid[null]
+2025-22-04 11 WARN  [http-nio-8080-exec-4] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [java.lang.IllegalArgumentException: role is invalid[null]]
+2025-22-14 11 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Calling :: AuthController :: registerUser()
+2025-22-14 11 INFO  [http-nio-8080-exec-3] c.becoder.controller.AuthController - AuthController : registerUser() : Exceution Start
+2025-22-14 11 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Calling :: AuthServiceImpl :: register()
+2025-22-14 11 INFO  [http-nio-8080-exec-3] c.b.service.impl.AuthServiceImpl - AuthServiceImpl : register() : Exceution Start
+2025-22-14 11 ERROR [http-nio-8080-exec-3] c.b.exception.GlobalExceptionHandler - GlobalExceptionHandler : handleIllegalArgumentException : mobno is invalid
+2025-22-14 11 WARN  [http-nio-8080-exec-3] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [java.lang.IllegalArgumentException: mobno is invalid]
+2025-22-15 11 INFO  [http-nio-8080-exec-4] com.becoder.aspect.LoggingAspect - Calling :: AuthController :: registerUser()
+2025-22-15 11 INFO  [http-nio-8080-exec-4] c.becoder.controller.AuthController - AuthController : registerUser() : Exceution Start
+2025-22-15 11 INFO  [http-nio-8080-exec-4] com.becoder.aspect.LoggingAspect - Calling :: AuthServiceImpl :: register()
+2025-22-15 11 INFO  [http-nio-8080-exec-4] c.b.service.impl.AuthServiceImpl - AuthServiceImpl : register() : Exceution Start
+2025-22-15 11 ERROR [http-nio-8080-exec-4] c.b.exception.GlobalExceptionHandler - GlobalExceptionHandler : handleIllegalArgumentException : role is invalid[null, null]
+2025-22-15 11 WARN  [http-nio-8080-exec-4] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [java.lang.IllegalArgumentException: role is invalid[null, null]]
+2025-22-21 11 INFO  [http-nio-8080-exec-5] com.becoder.aspect.LoggingAspect - Calling :: AuthController :: registerUser()
+2025-22-21 11 INFO  [http-nio-8080-exec-5] c.becoder.controller.AuthController - AuthController : registerUser() : Exceution Start
+2025-22-21 11 INFO  [http-nio-8080-exec-5] com.becoder.aspect.LoggingAspect - Calling :: AuthServiceImpl :: register()
+2025-22-21 11 INFO  [http-nio-8080-exec-5] c.b.service.impl.AuthServiceImpl - AuthServiceImpl : register() : Exceution Start
+2025-22-21 11 INFO  [http-nio-8080-exec-5] c.b.service.impl.AuthServiceImpl - Message : User Register success
+2025-22-21 11 INFO  [http-nio-8080-exec-5] com.becoder.aspect.LoggingAspect - Calling :: EmailService :: sendEmail()
+2025-22-21 11 INFO  [http-nio-8080-exec-5] com.becoder.aspect.LoggingAspect - Exceution End :: EmailService :: sendEmail() ::5331 ms
+2025-22-21 11 INFO  [http-nio-8080-exec-5] c.b.service.impl.AuthServiceImpl - Message : email send success
+2025-22-21 11 INFO  [http-nio-8080-exec-5] c.b.service.impl.AuthServiceImpl - AuthServiceImpl : register() : Exceution End
+2025-22-21 11 INFO  [http-nio-8080-exec-5] com.becoder.aspect.LoggingAspect - Exceution End :: AuthServiceImpl :: register() ::6060 ms
+2025-22-21 11 INFO  [http-nio-8080-exec-5] c.becoder.controller.AuthController - AuthController : registerUser() : Exceution End
+2025-22-21 11 INFO  [http-nio-8080-exec-5] com.becoder.aspect.LoggingAspect - Exceution End :: AuthController :: registerUser() ::6060 ms
+2025-22-24 11 ERROR [http-nio-8080-exec-2] c.b.exception.GlobalExceptionHandler - GlobalExceptionHandler : handleHttpMessageNotReadableException() : JSON parse error: Unexpected character ('"' (code 34)): was expecting comma to separate Object entries
+2025-22-24 11 WARN  [http-nio-8080-exec-2] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unexpected character ('"' (code 34)): was expecting comma to separate Object entries]
+2025-22-25 11 INFO  [http-nio-8080-exec-6] com.becoder.aspect.LoggingAspect - Calling :: AuthController :: login()
+2025-22-25 11 INFO  [http-nio-8080-exec-6] com.becoder.aspect.LoggingAspect - Calling :: AuthServiceImpl :: login()
+2025-22-25 11 INFO  [http-nio-8080-exec-6] com.becoder.aspect.LoggingAspect - Calling :: JwtServiceImpl :: generateToken()
+2025-22-25 11 INFO  [http-nio-8080-exec-6] com.becoder.aspect.LoggingAspect - Exceution End :: JwtServiceImpl :: generateToken() ::173 ms
+2025-22-25 11 INFO  [http-nio-8080-exec-6] com.becoder.aspect.LoggingAspect - Exceution End :: AuthServiceImpl :: login() ::515 ms
+2025-22-25 11 INFO  [http-nio-8080-exec-6] com.becoder.aspect.LoggingAspect - Exceution End :: AuthController :: login() ::515 ms
+2025-22-26 11 INFO  [http-nio-8080-exec-7] com.becoder.aspect.LoggingAspect - Calling :: CacheController :: removeAllCache()
+2025-22-26 11 INFO  [http-nio-8080-exec-7] com.becoder.aspect.LoggingAspect - Calling :: CacheManagerServiceImpl :: removeAllCache()
+2025-22-26 11 INFO  [http-nio-8080-exec-7] com.becoder.aspect.LoggingAspect - Exceution End :: CacheManagerServiceImpl :: removeAllCache() ::0 ms
+2025-22-26 11 INFO  [http-nio-8080-exec-7] com.becoder.aspect.LoggingAspect - Exceution End :: CacheController :: removeAllCache() ::2 ms
+2025-22-26 11 INFO  [http-nio-8080-exec-9] com.becoder.aspect.LoggingAspect - Calling :: CacheController :: getAllCache()
+2025-22-26 11 INFO  [http-nio-8080-exec-9] com.becoder.aspect.LoggingAspect - Calling :: CacheManagerServiceImpl :: getCache()
+2025-22-26 11 INFO  [http-nio-8080-exec-9] com.becoder.aspect.LoggingAspect - Exceution End :: CacheManagerServiceImpl :: getCache() ::0 ms
+2025-22-26 11 INFO  [http-nio-8080-exec-9] com.becoder.aspect.LoggingAspect - Exceution End :: CacheController :: getAllCache() ::0 ms

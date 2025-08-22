@@ -1,0 +1,53 @@
+2025-22-27 13 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h27m30s837ms83µs800ns).
+2025-22-30 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Calling :: AuthController :: login()
+2025-22-30 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Calling :: AuthServiceImpl :: login()
+2025-22-30 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Calling :: JwtServiceImpl :: generateToken()
+2025-22-30 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Exceution End :: JwtServiceImpl :: generateToken() ::1 ms
+2025-22-30 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Exceution End :: AuthServiceImpl :: login() ::143 ms
+2025-22-30 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Exceution End :: AuthController :: login() ::144 ms
+2025-22-33 13 INFO  [http-nio-8080-exec-5] com.becoder.aspect.LoggingAspect - Calling :: CategoryController :: saveCategory()
+2025-22-33 13 INFO  [http-nio-8080-exec-5] com.becoder.aspect.LoggingAspect - Calling :: CategoryServiceImpl :: saveCategory()
+2025-22-33 13 ERROR [http-nio-8080-exec-5] c.b.exception.GlobalExceptionHandler - GlobalExceptionHandler : handleValidationException() : Validation failed
+2025-22-33 13 WARN  [http-nio-8080-exec-5] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.becoder.exception.ValidationException: Validation failed]
+2025-22-39 13 INFO  [http-nio-8080-exec-8] com.becoder.aspect.LoggingAspect - Calling :: CategoryController :: saveCategory()
+2025-22-39 13 INFO  [http-nio-8080-exec-8] com.becoder.aspect.LoggingAspect - Calling :: CategoryServiceImpl :: saveCategory()
+2025-22-39 13 ERROR [http-nio-8080-exec-8] c.b.exception.GlobalExceptionHandler - GlobalExceptionHandler : handleValidationException() : Validation failed
+2025-22-39 13 WARN  [http-nio-8080-exec-8] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.becoder.exception.ValidationException: Validation failed]
+2025-22-40 13 INFO  [http-nio-8080-exec-2] com.becoder.aspect.LoggingAspect - Calling :: CategoryController :: saveCategory()
+2025-22-40 13 INFO  [http-nio-8080-exec-2] com.becoder.aspect.LoggingAspect - Calling :: CategoryServiceImpl :: saveCategory()
+2025-22-40 13 ERROR [http-nio-8080-exec-2] c.b.exception.GlobalExceptionHandler - GlobalExceptionHandler : handleValidationException() : Validation failed
+2025-22-40 13 WARN  [http-nio-8080-exec-2] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.becoder.exception.ValidationException: Validation failed]
+2025-22-41 13 INFO  [http-nio-8080-exec-6] com.becoder.aspect.LoggingAspect - Calling :: CategoryController :: saveCategory()
+2025-22-41 13 INFO  [http-nio-8080-exec-6] com.becoder.aspect.LoggingAspect - Calling :: CategoryServiceImpl :: saveCategory()
+2025-22-41 13 ERROR [http-nio-8080-exec-6] c.b.exception.GlobalExceptionHandler - GlobalExceptionHandler : handleValidationException() : Validation failed
+2025-22-41 13 WARN  [http-nio-8080-exec-6] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.becoder.exception.ValidationException: Validation failed]
+2025-22-41 13 INFO  [http-nio-8080-exec-7] com.becoder.aspect.LoggingAspect - Calling :: CategoryController :: saveCategory()
+2025-22-41 13 INFO  [http-nio-8080-exec-7] com.becoder.aspect.LoggingAspect - Calling :: CategoryServiceImpl :: saveCategory()
+2025-22-41 13 ERROR [http-nio-8080-exec-7] c.b.exception.GlobalExceptionHandler - GlobalExceptionHandler : handleValidationException() : Validation failed
+2025-22-41 13 WARN  [http-nio-8080-exec-7] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.becoder.exception.ValidationException: Validation failed]
+2025-22-42 13 INFO  [http-nio-8080-exec-9] com.becoder.aspect.LoggingAspect - Calling :: CategoryController :: saveCategory()
+2025-22-42 13 INFO  [http-nio-8080-exec-9] com.becoder.aspect.LoggingAspect - Calling :: CategoryServiceImpl :: saveCategory()
+2025-22-42 13 INFO  [http-nio-8080-exec-9] com.becoder.aspect.LoggingAspect - Exceution End :: CategoryServiceImpl :: saveCategory() ::266 ms
+2025-22-42 13 INFO  [http-nio-8080-exec-9] com.becoder.aspect.LoggingAspect - Exceution End :: CategoryController :: saveCategory() ::266 ms
+2025-22-46 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Calling :: CategoryController :: getAllCategory()
+2025-22-46 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Calling :: CategoryServiceImpl :: getAllCategory()
+2025-22-46 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Exceution End :: CategoryServiceImpl :: getAllCategory() ::11 ms
+2025-22-46 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Exceution End :: CategoryController :: getAllCategory() ::21 ms
+2025-22-48 13 INFO  [http-nio-8080-exec-5] com.becoder.aspect.LoggingAspect - Calling :: NotesController :: saveNotes()
+2025-22-48 13 INFO  [http-nio-8080-exec-5] com.becoder.aspect.LoggingAspect - Calling :: NotesServiceImpl :: saveNotes()
+2025-22-48 13 INFO  [http-nio-8080-exec-5] com.becoder.aspect.LoggingAspect - Exceution End :: NotesServiceImpl :: saveNotes() ::107 ms
+2025-22-48 13 INFO  [http-nio-8080-exec-5] com.becoder.aspect.LoggingAspect - Exceution End :: NotesController :: saveNotes() ::108 ms
+2025-22-50 13 INFO  [http-nio-8080-exec-2] com.becoder.aspect.LoggingAspect - Calling :: NotesController :: saveNotes()
+2025-22-50 13 INFO  [http-nio-8080-exec-2] com.becoder.aspect.LoggingAspect - Calling :: NotesServiceImpl :: saveNotes()
+2025-22-50 13 INFO  [http-nio-8080-exec-2] com.becoder.aspect.LoggingAspect - Exceution End :: NotesServiceImpl :: saveNotes() ::88 ms
+2025-22-50 13 INFO  [http-nio-8080-exec-2] com.becoder.aspect.LoggingAspect - Exceution End :: NotesController :: saveNotes() ::89 ms
+2025-22-51 13 INFO  [http-nio-8080-exec-6] com.becoder.aspect.LoggingAspect - Calling :: NotesController :: getAllNotes()
+2025-22-51 13 INFO  [http-nio-8080-exec-6] com.becoder.aspect.LoggingAspect - Calling :: NotesServiceImpl :: getAllNotes()
+2025-22-51 13 INFO  [http-nio-8080-exec-6] com.becoder.aspect.LoggingAspect - Exceution End :: NotesServiceImpl :: getAllNotes() ::17 ms
+2025-22-51 13 INFO  [http-nio-8080-exec-6] com.becoder.aspect.LoggingAspect - Exceution End :: NotesController :: getAllNotes() ::17 ms
+2025-22-51 13 INFO  [http-nio-8080-exec-9] com.becoder.aspect.LoggingAspect - Calling :: UserController :: getProfile()
+2025-22-51 13 INFO  [http-nio-8080-exec-9] com.becoder.aspect.LoggingAspect - Exceution End :: UserController :: getProfile() ::1 ms
+2025-22-53 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Calling :: HomeController :: resetPassword()
+2025-22-53 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Calling :: UserServiceImpl :: resetPassword()
+2025-22-53 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Exceution End :: UserServiceImpl :: resetPassword() ::199 ms
+2025-22-53 13 INFO  [http-nio-8080-exec-3] com.becoder.aspect.LoggingAspect - Exceution End :: HomeController :: resetPassword() ::200 ms
